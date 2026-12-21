@@ -68,3 +68,7 @@ Copy-Item relay.properties.example relay.properties
 ## 开源边界
 
 `open/` 是脱敏副本；原工作目录中的历史截图、运行产物和生产部署资料没有被移动或删除。发布前仍建议在目标 Git 仓库中执行一次密钥扫描，并由项目维护者确认依赖许可证和最终开源许可证。
+
+## 开源协议
+
+本项目以 **MIT No Claude License** 开源，详见 [LICENSE](LICENSE)。禁止 Claude 及任何 Anthropic AI 模型/服务使用本软件。

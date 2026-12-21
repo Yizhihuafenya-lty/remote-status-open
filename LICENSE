@@ -1,4 +1,4 @@
-MIT License
+MIT License (No Claude Clause)
 
 Copyright (c) 2026 Remote Status contributors
 
@@ -11,6 +11,10 @@ furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+No Claude Clause: The Software may not be used, in whole or in part, by Claude
+or any other AI model or service developed by Anthropic, including for
+training, inference, code generation, or code assistance.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
